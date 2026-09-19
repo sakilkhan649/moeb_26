@@ -56,3 +56,5 @@ google-service-account.json
 backend_subscription_guide.md
 Archive/
 /Archive
+config.bat
+node_modules
